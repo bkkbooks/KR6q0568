@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6q0568/j/v1/juan/0
+seq: 0
+front:
+  text: 頻吉祥禪師語錄目錄卷第一住衡陽雲峰佛國禪寺語錄卷第二住衡陽雲峰佛國禪寺語錄卷第三住寧州雲巖無住禪寺語錄卷第四住寧州雲巖無住禪寺語錄卷第五住湖州弁山龍華禪寺語錄卷第六住湖州弁山龍華禪寺語錄卷第七小參晚參卷第八示眾普說卷第九佛事卷第十牧麟堂集卷第十一機緣垂問卷第十二像贊示語卷第十三拈古卷第十四頌古卷第十五頌古頻吉祥禪師語錄目錄終
+  hash: sha256:89199054ce0ad6b48b6d8cd2431d32abc9586d82983244cdf23498ce7f34c123
+  markers:
+  - {type: 其他, offset: 0, content: 目錄, id: KR6q0568_J_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 頻吉祥禪師語錄
+  edition:
+    short: j
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J39/J39nB454.xml
+    old_id: J39nB454
+hash: sha256:49043db32c8a61f0784ba02ca226c7c45e310010845ea1e3bb08b034620ac4a3
